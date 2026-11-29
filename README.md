@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="frog_walk.svg" width="100%" alt="Walking Frog" />
+  <img src="frog_walk.gif" width="100" alt="Jumping Frog" />
 </p>
 
 <p align="center"> 
