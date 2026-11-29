@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Itim&weight=500&size=24&pause=1000&color=0E75B6&center=true&vCenter=true&width=550&height=45&lines=CPE+Student+%C2%B7+Dev+%C2%B7+Computer+Vision;Rajamangala+University+of+Technology+Lanna;Systems+Programming+%26+Algorithms" alt="CPE Student · Dev · Computer Vision" />
+  <img src="https://readme-typing-svg.demolab.com?font=Itim&size=24&color=0E75B6&center=true&vCenter=true&width=550&height=45&lines=CPE+Student+%C2%B7+Dev+%C2%B7+Computer+Vision;Rajamangala+University+of+Technology+Lanna;Systems+Programming+%26+Algorithms" alt="CPE Student · Dev · Computer Vision" />
 </p>
 
 <p align="center"> 
