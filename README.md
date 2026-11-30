@@ -5,7 +5,7 @@
 </p>
 
 <p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=FeeWarapakon&label=Profile%20views&color=0e75b6&style=flat" alt="FeeWarapakon" /> 
+  <img src="https://komarev.com/ghpvc/?username=FeeWarapakon&label=Profile%20views&color=000000&style=flat" alt="FeeWarapakon" /> 
 </p>
 
 </div>
