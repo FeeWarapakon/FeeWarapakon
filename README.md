@@ -11,8 +11,8 @@
 </div>
 
 - 🎓 **RMUTL :** **Rajamangala University of Technology Lanna** (`Computer Engineering`)
-- 💻 **I use daily :** `.cpp` , `.py` , `.cs` , `.c` , `.h` , `.hpp` , `.ipynb` , `.git` , `.json` , `.md`
-- 📚 **Courses :** [ENGCC304](https://github.com/FeeWarapakon/ENGCC304) , [ENGCE117](https://github.com/FeeWarapakon/ENGCE117) , [BASIC-Programming](https://github.com/FeeWarapakon/BASIC-Computer-Programming) , [Basic-C#](https://github.com/FeeWarapakon/BasicProgramingC-Sharp)
+- 💻 **I use daily :** `.py` , `.cpp` , `.ipynb` , `.c` , `.cs` , `.git`
+- 📚 **Courses :** [ENGCC304](https://github.com/FeeWarapakon/ENGCC304) (Programming) , [ENGCE117](https://github.com/FeeWarapakon/ENGCE117) (OOP Lab)
 - 🚀 **Projects :** 👁️ [Project-FaceRecognition](https://github.com/FeeWarapakon/Project-FaceRecognition) `Face Recognition & Verification`
 - 🎯 **Focus :** `Computer Vision` , `Systems Programming` , `Algorithms` , `Software Architecture`
 - 💬 **DM :** [Email Contact](mailto:your_email@rmutl.ac.th) · [FeeWarapakon](https://github.com/FeeWarapakon)
