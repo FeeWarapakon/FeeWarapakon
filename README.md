@@ -13,9 +13,9 @@
 - 🎓 **RMUTL :** **Rajamangala University of Technology Lanna** (`Computer Engineering`)
 - 💻 **I use daily :** `.py` , `.cpp` , `.ipynb` , `.c` , `.cs` , `.git`
 - 📚 **Courses :** [ENGCC304](https://github.com/FeeWarapakon/ENGCC304) (Programming) , [ENGCE117](https://github.com/FeeWarapakon/ENGCE117) (OOP Lab)
-- 🚀 **Projects :** 👁️ [Project-FaceRecognition](https://github.com/FeeWarapakon/Project-FaceRecognition) `Face Recognition & Verification`
-- 🎯 **Focus :** `Computer Vision` , `Systems Programming` , `Algorithms` , `Software Architecture`
-- 💬 **DM :** [Email Contact](mailto:your_email@rmutl.ac.th) · [FeeWarapakon](https://github.com/FeeWarapakon)
+- 🚀 **Projects :** 👁️ [Project-Face-Recognition](https://github.com/FeeWarapakon/Project-Face-Recognition) `Face Recognition & Verification` , 🧠 [Machine-Learning](https://github.com/FeeWarapakon/Machine-Learning) `Jupyter Notebook & ML Labs`
+- 🎯 **Focus :** `Computer Vision` , `Machine Learning` , `Systems Programming` , `Algorithms`
+- 💬 **DM :** [Email Contact](mailto:feenix7248@gmail.com) · [FeeWarapakon](https://github.com/FeeWarapakon)
 
 <p align="center">
   <img src="frog_jumping_banner.gif" width="100%" alt="Jumping Frog" />
